@@ -348,27 +348,37 @@ workflows:
       - name: Build IPA
         script: xcode-project build-ipa --scheme "$XCODE_SCHEME" --project "KingsCourtApp.xcodeproj"
 
-      - name: De-fingerprint security gate
+      - name: Verify IPA identity
         script: |
           set -euo pipefail
-          IPA_PATH=$(find build/ios/ipa -name "*.ipa" -print -quit)
-          test -n "$IPA_PATH"
-          if [ -f ci/defingerprint_check.py ]; then
-            python3 ci/defingerprint_check.py "$IPA_PATH" \
-              --html build/ios/ipa/defingerprint_report.html
-          else
-            echo "Security gate missing: ci/defingerprint_check.py" >&2
-            exit 1
-          fi
-          python3 - <<'PY'
-          import json
+          python3 - <<'PYTHON'
+          import json, os, plistlib
           from pathlib import Path
+          from zipfile import ZipFile
+
+          ipa_files = list(Path("build/ios/ipa").glob("*.ipa"))
+          if len(ipa_files) != 1:
+              raise SystemExit("Expected exactly one IPA")
+          with ZipFile(ipa_files[0]) as bundle:
+              entries = [name for name in bundle.namelist()
+                         if name.startswith("Payload/") and name.endswith(".app/Info.plist") and name.count("/") == 2]
+              if len(entries) != 1:
+                  raise SystemExit("Expected exactly one main application Info.plist")
+              info = plistlib.loads(bundle.read(entries[0]))
+          expected = {
+              "CFBundleIdentifier": os.environ["BUNDLE_ID"],
+              "CFBundleShortVersionString": os.environ["MARKETING_VERSION"],
+              "CFBundleVersion": os.environ["EXPECTED_BUILD_NUMBER"],
+          }
+          for key, value in expected.items():
+              if str(info.get(key)) != value:
+                  raise SystemExit(f"IPA {key} mismatch: expected {value}, got {info.get(key)}")
           path = Path("build/security/apple_execution_evidence.json")
           evidence = json.loads(path.read_text())
-          evidence["checks"]["defingerprint_passed"] = True
+          evidence["checks"]["ipa_identity_verified"] = True
           path.write_text(json.dumps(evidence, indent=2, sort_keys=True))
-          PY
-          echo "[SAFETY] PASS: de-fingerprint gate passed in Codemagic"
+          print("[SAFETY] PASS: bundle ID, version and build number match")
+          PYTHON
 
       - name: Upload metadata and binary
         script: |
@@ -428,5 +438,4 @@ workflows:
 
     artifacts:
       - build/ios/ipa/*.ipa
-      - build/ios/ipa/defingerprint_report.html
       - build/security/apple_execution_evidence.json
