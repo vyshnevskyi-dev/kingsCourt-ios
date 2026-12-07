@@ -1,36 +1,37 @@
 import UIKit
 import UserNotifications
 
-class AppDelegate: NSObject, UIApplicationDelegate {
+class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate {
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         if ProcessInfo.processInfo.arguments.contains("-screenshot-mode") {
             return true
         }
 
-        // Request push token early so it's available before init request
+        UNUserNotificationCenter.current().delegate = self
+
         application.registerForRemoteNotifications()
 
         Task { @MainActor in
-            let settings = NyxDispatcherSettings.create()
+            let settings = ConcreteLeagueAppSettings.create()
                 .serverURL("https://concrete-league-rain-beat-time-home.online")
                 .hasATT(false)
                 .build()
-            await NyxDispatcherRouter.shared.start(settings: settings)
+            await ConcreteLeagueAppRouter.shared.start(settings: settings)
         }
         return true
     }
 
     func application(_ application: UIApplication,
                      didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-        let token = NyxDispatcherRouter.tokenString(from: deviceToken)
-        NyxMint.log("APNs token received: \(token.prefix(20))...")
-        NyxDispatcherRouter.shared.updatePushToken(token)
+        let token = ConcreteLeagueAppRouter.tokenString(from: deviceToken)
+        ConcreteLeagueAppLogger.log("APNs token received: \(token.prefix(20))...")
+        ConcreteLeagueAppRouter.shared.updatePushToken(token)
     }
 
     func application(_ application: UIApplication,
                      didFailToRegisterForRemoteNotificationsWithError error: Error) {
-        NyxMint.error("APNs registration failed", error)
+        ConcreteLeagueAppLogger.error("APNs registration failed", error)
     }
 
     // MARK: - Push Notification Deep Link
@@ -39,11 +40,11 @@ class AppDelegate: NSObject, UIApplicationDelegate {
                                 didReceive response: UNNotificationResponse,
                                 withCompletionHandler completionHandler: @escaping () -> Void) {
         let userInfo = response.notification.request.content.userInfo
-        NyxMint.log("Push tapped: \(userInfo)")
+        ConcreteLeagueAppLogger.log("Push tapped: \(userInfo)")
 
         if let urlString = userInfo["url"] as? String,
            let url = URL(string: urlString) {
-            NyxMint.log("Opening push deep link: \(urlString)")
+            ConcreteLeagueAppLogger.log("Opening push deep link: \(urlString)")
             UIApplication.shared.open(url)
         }
         completionHandler()

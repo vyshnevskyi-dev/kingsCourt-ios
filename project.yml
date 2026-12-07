@@ -10,21 +10,11 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.9"
-    MARKETING_VERSION: "1.1.0"
-    CURRENT_PROJECT_VERSION: "1795720107"
+    MARKETING_VERSION: "1.1.1"
+    CURRENT_PROJECT_VERSION: "1796681963"
     CODE_SIGN_STYLE: Manual
     DEVELOPMENT_TEAM: 799QCM8MAT
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
-    # Strip local machine paths from the binary (anti-fingerprinting).
-    # The previous CLANG_MACRO_PREFIX_MAP / SWIFT_PREFIX_MAP / GCC_PREFIX_MAP
-    # settings were NO-OPS — Xcode has no such build settings, so the real
-    # source path (incl. the builder username + repos/<slug>) still baked
-    # into every `#file` literal (AppLogger.log defaults file: = #file).
-    # ConciseMagicFile makes `#file` evaluate to the short `Module/File.swift`
-    # form (verified: absolute path drops out of the binary). The clang/dwarf
-    # prefix-maps neutralise C/ObjC __FILE__ and the debug compilation dir.
-    OTHER_SWIFT_FLAGS: "-enable-upcoming-feature ConciseMagicFile -file-prefix-map $(SRCROOT)=."
-    OTHER_CFLAGS: "-ffile-prefix-map=$(SRCROOT)=."
 
 targets:
   KingsCourtApp:
@@ -34,13 +24,9 @@ targets:
     sources:
       - path: Sources
         type: group
-      - path: Sources/TrackerKit
-        type: group
-      - path: Sources/TrackerKit
-        type: group
-      - path: Sources/TrackerKit
-        type: group
       - path: Resources/Assets.xcassets
+        buildPhase: resources
+      - path: Resources/PrivacyInfo.xcprivacy
         buildPhase: resources
     settings:
       base:
@@ -63,6 +49,8 @@ targets:
           UIColorName: ""
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UISupportedInterfaceOrientations~ipad:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown

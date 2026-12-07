@@ -9,7 +9,7 @@ struct KingsCourtAppApp: App {
             if ProcessInfo.processInfo.arguments.contains("-screenshot-mode") {
                 ScreenshotRootView()
             } else {
-                NyxCoveView {
+                ConcreteLeagueRootView {
                     ContentView()
                 }
             }
