@@ -41,8 +41,24 @@ workflows:
               item.version_string == ENV.fetch("MARKETING_VERSION")
           end
           abort("ASC version not found") unless version
-          build = version.get_build
-          abort("ASC build not selected") unless build
+          expected = ENV.fetch("EXPECTED_BUILD_NUMBER")
+          build = nil
+          24.times do
+            build = Spaceship::ConnectAPI::Build.all(
+              app_id: app.id,
+              platform: Spaceship::ConnectAPI::Platform::IOS,
+              version: ENV.fetch("MARKETING_VERSION"),
+              build_number: expected
+            ).first
+            abort("ASC build processing failed: #{build.processing_state}") if build && %w[FAILED INVALID].include?(build.processing_state)
+            break if build && build.processing_state == "VALID"
+            sleep 15
+          end
+          abort("Expected ASC build is not ready: #{expected}") unless build && build.processing_state == "VALID"
+          version.select_build(build_id: build.id)
+          detail = version.fetch_app_store_review_detail
+          abort("ASC review details not found") unless detail
+          detail.update(attributes: { notes: ENV.fetch("REVIEW_NOTES") })
           if build.uses_non_exempt_encryption.nil?
             build.update(attributes: { uses_non_exempt_encryption: false })
           end
@@ -52,6 +68,7 @@ workflows:
             --api_key_path /tmp/appfactory_asc_key.json \
             --app_identifier "$BUNDLE_ID" \
             --app_version "$MARKETING_VERSION" \
+            --build_number "$EXPECTED_BUILD_NUMBER" \
             --skip_binary_upload true \
             --skip_screenshots true \
             --skip_metadata true \
