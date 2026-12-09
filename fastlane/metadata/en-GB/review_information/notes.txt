@@ -1,1 +1,7 @@
-We removed the additional AES-GCM encryption layer used for API requests and responses, along with the previously undisclosed device profiling for click matching and alternate server discovery. Server-configured web content remains available. When enabled, event and partner interstitials are clearly labeled, can be closed immediately, and offer “Why this ad?” and “Report Ad” controls. The app includes an emergency update screen that can require a newer version to help protect users’ data. If you have any questions, we’ll be happy to clarify or address them.
+Hello App Review,
+
+In response to Guideline 2.5.19, this build removes the remote presentation SDK from the app target, including the server-driven screen selector, remote blocking screens, and partner interstitials. It opens directly to the native tournament companion, including offline. This build also removes the screenshot-only launch mode.
+
+No account is required. Open the app and use its navigation to browse fixtures, teams, standings, brackets and venues for the fictional tournament.
+
+Thank you for reviewing Concrete League.

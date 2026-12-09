@@ -9,27 +9,20 @@
 /* Begin PBXBuildFile section */
 		098200E2FB05CBE4AB2ED4F8 /* MerchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B66D7B2593423A3E659242 /* MerchView.swift */; };
 		09C5872BD7C468682FF2D0A7 /* MatchDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34DF3A93ADD465595A89E8CD /* MatchDetailView.swift */; };
-		0ED236D71F50517DAFE72867 /* ConcreteLeaguePushBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB51DA4A23995D309A8A9CC /* ConcreteLeaguePushBanner.swift */; };
 		0F3167BBA961E69731CDC277 /* BracketNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3838C2317CE93C7ABD8C35F5 /* BracketNode.swift */; };
-		113B50051495B1F173D87CA0 /* ConcreteLeagueDeepLinkRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DAB4A360F03CFE90F9A642C /* ConcreteLeagueDeepLinkRouter.swift */; };
 		126A7B5AD5B625E21DC71C83 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23F563C5A8781022238F650 /* ScheduleView.swift */; };
 		1494A1815A785E2685E00BFA /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F98D418EF9229FD2C3CA8CD /* ProfileView.swift */; };
 		18DA2393CEADD12D65F24F97 /* Match.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E1933CAE29A05921BA3520 /* Match.swift */; };
 		1C29770100BB4B6CA45BA463 /* MerchDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98185198F7C293CE9AAA7C23 /* MerchDetailView.swift */; };
 		1EDC182BAC7ACC0887141429 /* VotingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40CB3FCD7E2DFB312B9B2C7 /* VotingView.swift */; };
-		2058FBED8A494C45050410DC /* ConcreteLeagueRateSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C2E9E7F4D3577442A801BF /* ConcreteLeagueRateSheet.swift */; };
 		24A39E758884006F571A59D1 /* BarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81AA6CD1888AC7F2B02F5C1E /* BarViewModel.swift */; };
-		25304CB93760A8C1BC2F2953 /* ConcreteLeagueWirePaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8E3859704801A24F1B9AF05 /* ConcreteLeagueWirePaths.swift */; };
-		2D77790EF28C5806BF3C92AA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0079448AC5BC4A2B64CE36 /* AppDelegate.swift */; };
 		2ECC35B55E7113B40F122A1E /* MatchPredictionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2795AE0F376793BB1612C4 /* MatchPredictionDetailView.swift */; };
 		3362389189E33024526278EB /* TournamentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE374AF392165BF207AE6AAC /* TournamentViewModel.swift */; };
 		3A368D07E3D7C90F167C0004 /* VotingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F36545539493FC06F0EFCB /* VotingViewModel.swift */; };
 		418624B27041E7416A92501C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3E56C06F70FF1E2563835D4E /* PrivacyInfo.xcprivacy */; };
 		463D22DFC11E1BC647EF235C /* MerchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7600568307A0981FCC56028 /* MerchViewModel.swift */; };
-		5404A27CD19419CBF7F889FB /* ConcreteLeagueSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BDA9003682F818688C03C6 /* ConcreteLeagueSettingsView.swift */; };
 		5D8F336DA7D5744072F9F400 /* Ticket.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE21F6CC585FC7A33DD11F98 /* Ticket.swift */; };
 		5D9A9A02F61F74BB95494455 /* BracketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA878A56C7D4DD2706A2B509 /* BracketView.swift */; };
-		605DEF084CCC047FDB6BD74C /* NetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 742D923A2193764076C34605 /* NetworkModels.swift */; };
 		6EC4725BBCF5E921D260264B /* Fighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295478B040AC64E1ED95C941 /* Fighter.swift */; };
 		747A79E89E62B50CFACF294C /* TicketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1610C51817181448BE17507 /* TicketView.swift */; };
 		75047114B9EDAF1585C8524F /* FighterDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279090274C9CBD405BDE558B /* FighterDetailView.swift */; };
@@ -37,53 +30,25 @@
 		7C0F7193476D8D6090CEA36F /* BarOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE13C513A7ABA6DE5AB21CD /* BarOrder.swift */; };
 		7C5655D49126279EF36246BE /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E867BBE54F42EC6905E266 /* SettingsView.swift */; };
 		7DA8AD9B26456AEFEAC7DF03 /* BarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC243A7A7DC564098959361C /* BarItem.swift */; };
-		7F485CF8F35C671B97507143 /* ConcreteLeagueOverlayHub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C40A321D45323A44E24D5A /* ConcreteLeagueOverlayHub.swift */; };
-		828D8A751B5D9D82F1033723 /* ConcreteLeagueBottomSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F05C7FB146AF54E1A40904 /* ConcreteLeagueBottomSheet.swift */; };
-		8C9D68C218C45D11A9B5E184 /* ConcreteLeagueSecurityUpdateNoticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6429F546801F91A960A236DB /* ConcreteLeagueSecurityUpdateNoticeView.swift */; };
-		8F3BD31D9B6C9131D00EC43A /* ConcreteLeagueAppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE876C35F7E9EC2FF57287D6 /* ConcreteLeagueAppTheme.swift */; };
 		94DF912689B3D75857C08348 /* TicketViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C073CDD36B8CEA3D4E5B1C00 /* TicketViewModel.swift */; };
-		9875BDEC284F1C5169DFC4B5 /* ConcreteLeagueAppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B358C2AB324E981752A48215 /* ConcreteLeagueAppConfig.swift */; };
 		9BC812496C601D3E817E1EFE /* FightersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2967928380BC81F1065CB3 /* FightersView.swift */; };
 		A77D26382E55554C838F1DB7 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BD39149F752C2ABDC7C06A /* ResultsView.swift */; };
 		A7A185FE2D53422B7B2E575F /* MerchCartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 275920391802A519C50C5F74 /* MerchCartView.swift */; };
-		ABD877E8656C5A53EAF72D77 /* ConcreteLeaguePushSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43465A2416F15A3D877ED456 /* ConcreteLeaguePushSheet.swift */; };
 		AC8FA063BE989CD79AB79FDF /* KingsCourtAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5603872025626597EC3BFB4 /* KingsCourtAppApp.swift */; };
-		AF2D1F653FE6BE1BA1D9455D /* ConcreteLeaguePushPayloadHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D793F860AC035074E9B273F0 /* ConcreteLeaguePushPayloadHandler.swift */; };
-		B54CF642DD71FD581A3B25E2 /* ConcreteLeagueStringVault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B15667A234A88AA8B49C1A7 /* ConcreteLeagueStringVault.swift */; };
 		BB58D0371F826CA0A19B06AE /* MerchOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F9927B2967CB4AD3E7B5560 /* MerchOrder.swift */; };
-		C3A898226A4384E07057EC40 /* ConcreteLeagueRuntimeUnavailableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69F094D76B4E6B1A28870A0E /* ConcreteLeagueRuntimeUnavailableView.swift */; };
-		C5395961D06D236D46BA82C8 /* ConcreteLeagueNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7447E60F54C6496A65DDC262 /* ConcreteLeagueNetworkClient.swift */; };
-		C57FE0D27F37E09CFB2F87CA /* AppButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4F3FCB47F9109DDA4431756 /* AppButtons.swift */; };
-		CBDE01ED8EC2A0C449CDFA10 /* WebBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A421D007E6762D05F8DFAA7 /* WebBridge.swift */; };
 		CD6190B8569C9C89BE9473CA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20213A7A1109F6B25EA9392 /* Theme.swift */; };
 		CD6F37C5BCCBD19ED1B863E7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6AE6AB0094366ED1C14D5F /* ContentView.swift */; };
-		CE0D47790CB5E4C0143C00C9 /* ConcreteLeagueLocalStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1628CA1B0F737E70FA4CBF9 /* ConcreteLeagueLocalStorage.swift */; };
 		D302248C3B30710A4F8D1BF4 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F996DAC097F862554C0D15 /* AppConstants.swift */; };
-		D7D63C1C900497C17F669F3F /* ConcreteLeagueNativeAdSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A966FF85F19D4E102922223 /* ConcreteLeagueNativeAdSheet.swift */; };
 		DFCF2D1304F0ED4FFB606D29 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F838C5C973985FFA0D0C338 /* Assets.xcassets */; };
-		E254942D32B6BDE25692D1B9 /* ConcreteLeagueRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00457BD603BFC8E933ACCFE /* ConcreteLeagueRootView.swift */; };
 		E51C77184F98C3BE88DC9743 /* BarOrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AFE15D50C1DC96ED4696356 /* BarOrdersView.swift */; };
-		E58473C9CE921FB8EDD34F3A /* ConcreteLeagueDeviceHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03EE87700A33174555A2DFC5 /* ConcreteLeagueDeviceHelper.swift */; };
 		E8022946703F21FA3C1C5CA4 /* MerchItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B88522FE11F9FDB24AD57C1 /* MerchItem.swift */; };
 		E9898FD053FE598F0E81A17D /* VoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F8E94059EB1CE64107409C /* VoteDetailView.swift */; };
-		EC0C1B33EEAF4DA0BA8EB459 /* ConcreteLeaguePrivacySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516A091E6F64AC8B1B8B4415 /* ConcreteLeaguePrivacySheet.swift */; };
-		F20A5C577CDC340342D11799 /* ConcreteLeaguePrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F22D7D6FE8C1821C0A410B9 /* ConcreteLeaguePrivacyWebView.swift */; };
-		F773974C9FCC2851AF125250 /* ConcreteLeagueAppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B9DFD0A98935F29E46BD96 /* ConcreteLeagueAppRouter.swift */; };
 		F8CFA719BDCB2A6886045083 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B7B69F49CEAE9425B8AE0A /* Color+Hex.swift */; };
-		F9ECA8E15AA283B3198BD85A /* ConcreteLeagueHMACSigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F4F6EB45F5701CD31F74CEE /* ConcreteLeagueHMACSigner.swift */; };
-		FBD3A7FAB2B9E32DC854145E /* ConversionEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09CC68CEEF4EDE5FEBD8190 /* ConversionEvents.swift */; };
 		FBF46DD9650A5CA6EF188F2F /* BarMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93EBAB067ACFD9E41F214CF3 /* BarMenuView.swift */; };
-		FD387E360A7B3C322A78D41E /* ConcreteLeagueAppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D5752C9E63AE156FB589D7 /* ConcreteLeagueAppLogger.swift */; };
-		FD3DDF93EE4E8B4905D6A826 /* ConcreteLeagueWebContentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88959C7116C962F46161F26C /* ConcreteLeagueWebContentController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		02D5752C9E63AE156FB589D7 /* ConcreteLeagueAppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueAppLogger.swift; sourceTree = "<group>"; };
-		03EE87700A33174555A2DFC5 /* ConcreteLeagueDeviceHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueDeviceHelper.swift; sourceTree = "<group>"; };
-		0F22D7D6FE8C1821C0A410B9 /* ConcreteLeaguePrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeaguePrivacyWebView.swift; sourceTree = "<group>"; };
 		0F9927B2967CB4AD3E7B5560 /* MerchOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchOrder.swift; sourceTree = "<group>"; };
-		1A966FF85F19D4E102922223 /* ConcreteLeagueNativeAdSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueNativeAdSheet.swift; sourceTree = "<group>"; };
-		24C2E9E7F4D3577442A801BF /* ConcreteLeagueRateSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueRateSheet.swift; sourceTree = "<group>"; };
 		275920391802A519C50C5F74 /* MerchCartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchCartView.swift; sourceTree = "<group>"; };
 		279090274C9CBD405BDE558B /* FighterDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FighterDetailView.swift; sourceTree = "<group>"; };
 		295478B040AC64E1ED95C941 /* Fighter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fighter.swift; sourceTree = "<group>"; };
@@ -93,85 +58,38 @@
 		3E56C06F70FF1E2563835D4E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3F838C5C973985FFA0D0C338 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3F98D418EF9229FD2C3CA8CD /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
-		40BDA9003682F818688C03C6 /* ConcreteLeagueSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueSettingsView.swift; sourceTree = "<group>"; };
-		43465A2416F15A3D877ED456 /* ConcreteLeaguePushSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeaguePushSheet.swift; sourceTree = "<group>"; };
-		49B9DFD0A98935F29E46BD96 /* ConcreteLeagueAppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueAppRouter.swift; sourceTree = "<group>"; };
 		4AFE15D50C1DC96ED4696356 /* BarOrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarOrdersView.swift; sourceTree = "<group>"; };
 		4C2967928380BC81F1065CB3 /* FightersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FightersView.swift; sourceTree = "<group>"; };
-		4F4F6EB45F5701CD31F74CEE /* ConcreteLeagueHMACSigner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueHMACSigner.swift; sourceTree = "<group>"; };
-		4FB51DA4A23995D309A8A9CC /* ConcreteLeaguePushBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeaguePushBanner.swift; sourceTree = "<group>"; };
-		516A091E6F64AC8B1B8B4415 /* ConcreteLeaguePrivacySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeaguePrivacySheet.swift; sourceTree = "<group>"; };
 		52F996DAC097F862554C0D15 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
-		5A421D007E6762D05F8DFAA7 /* WebBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebBridge.swift; sourceTree = "<group>"; };
-		5B15667A234A88AA8B49C1A7 /* ConcreteLeagueStringVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueStringVault.swift; sourceTree = "<group>"; };
-		5DAB4A360F03CFE90F9A642C /* ConcreteLeagueDeepLinkRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueDeepLinkRouter.swift; sourceTree = "<group>"; };
-		6429F546801F91A960A236DB /* ConcreteLeagueSecurityUpdateNoticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueSecurityUpdateNoticeView.swift; sourceTree = "<group>"; };
-		64C40A321D45323A44E24D5A /* ConcreteLeagueOverlayHub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueOverlayHub.swift; sourceTree = "<group>"; };
-		69F094D76B4E6B1A28870A0E /* ConcreteLeagueRuntimeUnavailableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueRuntimeUnavailableView.swift; sourceTree = "<group>"; };
 		6B88522FE11F9FDB24AD57C1 /* MerchItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchItem.swift; sourceTree = "<group>"; };
-		742D923A2193764076C34605 /* NetworkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkModels.swift; sourceTree = "<group>"; };
-		7447E60F54C6496A65DDC262 /* ConcreteLeagueNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueNetworkClient.swift; sourceTree = "<group>"; };
 		81AA6CD1888AC7F2B02F5C1E /* BarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarViewModel.swift; sourceTree = "<group>"; };
 		82E1933CAE29A05921BA3520 /* Match.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Match.swift; sourceTree = "<group>"; };
-		88959C7116C962F46161F26C /* ConcreteLeagueWebContentController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueWebContentController.swift; sourceTree = "<group>"; };
-		8B0079448AC5BC4A2B64CE36 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		919081B61B0B869211AA5471 /* KingsCourtApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KingsCourtApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		93EBAB067ACFD9E41F214CF3 /* BarMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarMenuView.swift; sourceTree = "<group>"; };
-		96F05C7FB146AF54E1A40904 /* ConcreteLeagueBottomSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueBottomSheet.swift; sourceTree = "<group>"; };
 		98185198F7C293CE9AAA7C23 /* MerchDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchDetailView.swift; sourceTree = "<group>"; };
 		A0B66D7B2593423A3E659242 /* MerchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchView.swift; sourceTree = "<group>"; };
-		A8E3859704801A24F1B9AF05 /* ConcreteLeagueWirePaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueWirePaths.swift; sourceTree = "<group>"; };
-		B358C2AB324E981752A48215 /* ConcreteLeagueAppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueAppConfig.swift; sourceTree = "<group>"; };
 		B4E867BBE54F42EC6905E266 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		B5603872025626597EC3BFB4 /* KingsCourtAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KingsCourtAppApp.swift; sourceTree = "<group>"; };
 		BE21F6CC585FC7A33DD11F98 /* Ticket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ticket.swift; sourceTree = "<group>"; };
 		BF6AE6AB0094366ED1C14D5F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BFBED4F0AD27E47BB6E5930F /* Vote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vote.swift; sourceTree = "<group>"; };
 		C073CDD36B8CEA3D4E5B1C00 /* TicketViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketViewModel.swift; sourceTree = "<group>"; };
-		C1628CA1B0F737E70FA4CBF9 /* ConcreteLeagueLocalStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueLocalStorage.swift; sourceTree = "<group>"; };
 		C20213A7A1109F6B25EA9392 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		C4F36545539493FC06F0EFCB /* VotingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VotingViewModel.swift; sourceTree = "<group>"; };
 		CA878A56C7D4DD2706A2B509 /* BracketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BracketView.swift; sourceTree = "<group>"; };
-		D793F860AC035074E9B273F0 /* ConcreteLeaguePushPayloadHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeaguePushPayloadHandler.swift; sourceTree = "<group>"; };
 		DCE13C513A7ABA6DE5AB21CD /* BarOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarOrder.swift; sourceTree = "<group>"; };
 		DE374AF392165BF207AE6AAC /* TournamentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TournamentViewModel.swift; sourceTree = "<group>"; };
-		E00457BD603BFC8E933ACCFE /* ConcreteLeagueRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueRootView.swift; sourceTree = "<group>"; };
-		E09CC68CEEF4EDE5FEBD8190 /* ConversionEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionEvents.swift; sourceTree = "<group>"; };
 		E23F563C5A8781022238F650 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
 		E2B7B69F49CEAE9425B8AE0A /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
-		E4F3FCB47F9109DDA4431756 /* AppButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppButtons.swift; sourceTree = "<group>"; };
 		E5BD39149F752C2ABDC7C06A /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
 		F1610C51817181448BE17507 /* TicketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketView.swift; sourceTree = "<group>"; };
 		F40CB3FCD7E2DFB312B9B2C7 /* VotingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VotingView.swift; sourceTree = "<group>"; };
 		F6F8E94059EB1CE64107409C /* VoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoteDetailView.swift; sourceTree = "<group>"; };
 		F7600568307A0981FCC56028 /* MerchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MerchViewModel.swift; sourceTree = "<group>"; };
 		FC243A7A7DC564098959361C /* BarItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarItem.swift; sourceTree = "<group>"; };
-		FE876C35F7E9EC2FF57287D6 /* ConcreteLeagueAppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcreteLeagueAppTheme.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		04C4B011FB9842D03D76DBF4 /* Sheets */ = {
-			isa = PBXGroup;
-			children = (
-				96F05C7FB146AF54E1A40904 /* ConcreteLeagueBottomSheet.swift */,
-				1A966FF85F19D4E102922223 /* ConcreteLeagueNativeAdSheet.swift */,
-				516A091E6F64AC8B1B8B4415 /* ConcreteLeaguePrivacySheet.swift */,
-				43465A2416F15A3D877ED456 /* ConcreteLeaguePushSheet.swift */,
-				24C2E9E7F4D3577442A801BF /* ConcreteLeagueRateSheet.swift */,
-			);
-			path = Sheets;
-			sourceTree = "<group>";
-		};
-		075AC64289C56DE3D588F631 /* Network */ = {
-			isa = PBXGroup;
-			children = (
-				7447E60F54C6496A65DDC262 /* ConcreteLeagueNetworkClient.swift */,
-				A8E3859704801A24F1B9AF05 /* ConcreteLeagueWirePaths.swift */,
-				742D923A2193764076C34605 /* NetworkModels.swift */,
-			);
-			path = Network;
-			sourceTree = "<group>";
-		};
 		0B320576E4985BDD4841C32D /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -183,7 +101,6 @@
 		0CC68B9E2745AFDCB9979187 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				8B0079448AC5BC4A2B64CE36 /* AppDelegate.swift */,
 				B5603872025626597EC3BFB4 /* KingsCourtAppApp.swift */,
 			);
 			path = App;
@@ -199,24 +116,6 @@
 				C4F36545539493FC06F0EFCB /* VotingViewModel.swift */,
 			);
 			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		312ED0AD79F73F0942E46C8A /* Theme */ = {
-			isa = PBXGroup;
-			children = (
-				FE876C35F7E9EC2FF57287D6 /* ConcreteLeagueAppTheme.swift */,
-			);
-			path = Theme;
-			sourceTree = "<group>";
-		};
-		444B44AD3DF36CF7F6D50ABF /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				B358C2AB324E981752A48215 /* ConcreteLeagueAppConfig.swift */,
-				02D5752C9E63AE156FB589D7 /* ConcreteLeagueAppLogger.swift */,
-				03EE87700A33174555A2DFC5 /* ConcreteLeagueDeviceHelper.swift */,
-			);
-			path = Core;
 			sourceTree = "<group>";
 		};
 		4E71397483F165505EE57B9D /* Models */ = {
@@ -244,22 +143,6 @@
 			);
 			sourceTree = "<group>";
 		};
-		6F705166A154F91E77EFB0C0 /* Components */ = {
-			isa = PBXGroup;
-			children = (
-				E4F3FCB47F9109DDA4431756 /* AppButtons.swift */,
-			);
-			path = Components;
-			sourceTree = "<group>";
-		};
-		83DE874EB94BDA8BCA300FF1 /* Push */ = {
-			isa = PBXGroup;
-			children = (
-				D793F860AC035074E9B273F0 /* ConcreteLeaguePushPayloadHandler.swift */,
-			);
-			path = Push;
-			sourceTree = "<group>";
-		};
 		9154BE230D992A6373C9C11F /* Views */ = {
 			isa = PBXGroup;
 			children = (
@@ -285,20 +168,6 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
-		96590F48CE7D0755D961A697 /* Interface */ = {
-			isa = PBXGroup;
-			children = (
-				69F094D76B4E6B1A28870A0E /* ConcreteLeagueRuntimeUnavailableView.swift */,
-				6429F546801F91A960A236DB /* ConcreteLeagueSecurityUpdateNoticeView.swift */,
-				6F705166A154F91E77EFB0C0 /* Components */,
-				BDE0979E605B9EA76CB55F55 /* Overlays */,
-				D4F10CF5C6C803487F780F4E /* Settings */,
-				04C4B011FB9842D03D76DBF4 /* Sheets */,
-				312ED0AD79F73F0942E46C8A /* Theme */,
-			);
-			path = Interface;
-			sourceTree = "<group>";
-		};
 		B55C71015B6B20E05B0F5ABD /* Utils */ = {
 			isa = PBXGroup;
 			children = (
@@ -318,95 +187,16 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		B7D75AB868C96005E3153C85 /* Storage */ = {
-			isa = PBXGroup;
-			children = (
-				C1628CA1B0F737E70FA4CBF9 /* ConcreteLeagueLocalStorage.swift */,
-			);
-			path = Storage;
-			sourceTree = "<group>";
-		};
-		BDE0979E605B9EA76CB55F55 /* Overlays */ = {
-			isa = PBXGroup;
-			children = (
-				64C40A321D45323A44E24D5A /* ConcreteLeagueOverlayHub.swift */,
-				4FB51DA4A23995D309A8A9CC /* ConcreteLeaguePushBanner.swift */,
-			);
-			path = Overlays;
-			sourceTree = "<group>";
-		};
 		C3B38951FC4128D027CE8AD4 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
 				0CC68B9E2745AFDCB9979187 /* App */,
-				F352A4BDB07169AB482D6996 /* ConcreteLeagueKit */,
 				4E71397483F165505EE57B9D /* Models */,
 				B55C71015B6B20E05B0F5ABD /* Utils */,
 				1047188083E7D70DB6E7AE9F /* ViewModels */,
 				9154BE230D992A6373C9C11F /* Views */,
 			);
 			path = Sources;
-			sourceTree = "<group>";
-		};
-		C50D0F6D4FDBFB7C36764EB3 /* WebContent */ = {
-			isa = PBXGroup;
-			children = (
-				88959C7116C962F46161F26C /* ConcreteLeagueWebContentController.swift */,
-				5A421D007E6762D05F8DFAA7 /* WebBridge.swift */,
-			);
-			path = WebContent;
-			sourceTree = "<group>";
-		};
-		D4F10CF5C6C803487F780F4E /* Settings */ = {
-			isa = PBXGroup;
-			children = (
-				0F22D7D6FE8C1821C0A410B9 /* ConcreteLeaguePrivacyWebView.swift */,
-				40BDA9003682F818688C03C6 /* ConcreteLeagueSettingsView.swift */,
-			);
-			path = Settings;
-			sourceTree = "<group>";
-		};
-		DDA92C91F42F432F32221725 /* Security */ = {
-			isa = PBXGroup;
-			children = (
-				4F4F6EB45F5701CD31F74CEE /* ConcreteLeagueHMACSigner.swift */,
-				5B15667A234A88AA8B49C1A7 /* ConcreteLeagueStringVault.swift */,
-			);
-			path = Security;
-			sourceTree = "<group>";
-		};
-		E3D16C44758CB6A0272753EC /* DeepLink */ = {
-			isa = PBXGroup;
-			children = (
-				5DAB4A360F03CFE90F9A642C /* ConcreteLeagueDeepLinkRouter.swift */,
-			);
-			path = DeepLink;
-			sourceTree = "<group>";
-		};
-		EE5F5B5D083328B2A030DEE3 /* Router */ = {
-			isa = PBXGroup;
-			children = (
-				49B9DFD0A98935F29E46BD96 /* ConcreteLeagueAppRouter.swift */,
-				E09CC68CEEF4EDE5FEBD8190 /* ConversionEvents.swift */,
-			);
-			path = Router;
-			sourceTree = "<group>";
-		};
-		F352A4BDB07169AB482D6996 /* ConcreteLeagueKit */ = {
-			isa = PBXGroup;
-			children = (
-				E00457BD603BFC8E933ACCFE /* ConcreteLeagueRootView.swift */,
-				444B44AD3DF36CF7F6D50ABF /* Core */,
-				E3D16C44758CB6A0272753EC /* DeepLink */,
-				96590F48CE7D0755D961A697 /* Interface */,
-				075AC64289C56DE3D588F631 /* Network */,
-				83DE874EB94BDA8BCA300FF1 /* Push */,
-				EE5F5B5D083328B2A030DEE3 /* Router */,
-				DDA92C91F42F432F32221725 /* Security */,
-				B7D75AB868C96005E3153C85 /* Storage */,
-				C50D0F6D4FDBFB7C36764EB3 /* WebContent */,
-			);
-			path = ConcreteLeagueKit;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -481,9 +271,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C57FE0D27F37E09CFB2F87CA /* AppButtons.swift in Sources */,
 				D302248C3B30710A4F8D1BF4 /* AppConstants.swift in Sources */,
-				2D77790EF28C5806BF3C92AA /* AppDelegate.swift in Sources */,
 				7DA8AD9B26456AEFEAC7DF03 /* BarItem.swift in Sources */,
 				FBF46DD9650A5CA6EF188F2F /* BarMenuView.swift in Sources */,
 				7C0F7193476D8D6090CEA36F /* BarOrder.swift in Sources */,
@@ -492,33 +280,7 @@
 				0F3167BBA961E69731CDC277 /* BracketNode.swift in Sources */,
 				5D9A9A02F61F74BB95494455 /* BracketView.swift in Sources */,
 				F8CFA719BDCB2A6886045083 /* Color+Hex.swift in Sources */,
-				9875BDEC284F1C5169DFC4B5 /* ConcreteLeagueAppConfig.swift in Sources */,
-				FD387E360A7B3C322A78D41E /* ConcreteLeagueAppLogger.swift in Sources */,
-				F773974C9FCC2851AF125250 /* ConcreteLeagueAppRouter.swift in Sources */,
-				8F3BD31D9B6C9131D00EC43A /* ConcreteLeagueAppTheme.swift in Sources */,
-				828D8A751B5D9D82F1033723 /* ConcreteLeagueBottomSheet.swift in Sources */,
-				113B50051495B1F173D87CA0 /* ConcreteLeagueDeepLinkRouter.swift in Sources */,
-				E58473C9CE921FB8EDD34F3A /* ConcreteLeagueDeviceHelper.swift in Sources */,
-				F9ECA8E15AA283B3198BD85A /* ConcreteLeagueHMACSigner.swift in Sources */,
-				CE0D47790CB5E4C0143C00C9 /* ConcreteLeagueLocalStorage.swift in Sources */,
-				D7D63C1C900497C17F669F3F /* ConcreteLeagueNativeAdSheet.swift in Sources */,
-				C5395961D06D236D46BA82C8 /* ConcreteLeagueNetworkClient.swift in Sources */,
-				7F485CF8F35C671B97507143 /* ConcreteLeagueOverlayHub.swift in Sources */,
-				EC0C1B33EEAF4DA0BA8EB459 /* ConcreteLeaguePrivacySheet.swift in Sources */,
-				F20A5C577CDC340342D11799 /* ConcreteLeaguePrivacyWebView.swift in Sources */,
-				0ED236D71F50517DAFE72867 /* ConcreteLeaguePushBanner.swift in Sources */,
-				AF2D1F653FE6BE1BA1D9455D /* ConcreteLeaguePushPayloadHandler.swift in Sources */,
-				ABD877E8656C5A53EAF72D77 /* ConcreteLeaguePushSheet.swift in Sources */,
-				2058FBED8A494C45050410DC /* ConcreteLeagueRateSheet.swift in Sources */,
-				E254942D32B6BDE25692D1B9 /* ConcreteLeagueRootView.swift in Sources */,
-				C3A898226A4384E07057EC40 /* ConcreteLeagueRuntimeUnavailableView.swift in Sources */,
-				8C9D68C218C45D11A9B5E184 /* ConcreteLeagueSecurityUpdateNoticeView.swift in Sources */,
-				5404A27CD19419CBF7F889FB /* ConcreteLeagueSettingsView.swift in Sources */,
-				B54CF642DD71FD581A3B25E2 /* ConcreteLeagueStringVault.swift in Sources */,
-				FD3DDF93EE4E8B4905D6A826 /* ConcreteLeagueWebContentController.swift in Sources */,
-				25304CB93760A8C1BC2F2953 /* ConcreteLeagueWirePaths.swift in Sources */,
 				CD6F37C5BCCBD19ED1B863E7 /* ContentView.swift in Sources */,
-				FBD3A7FAB2B9E32DC854145E /* ConversionEvents.swift in Sources */,
 				6EC4725BBCF5E921D260264B /* Fighter.swift in Sources */,
 				75047114B9EDAF1585C8524F /* FighterDetailView.swift in Sources */,
 				9BC812496C601D3E817E1EFE /* FightersView.swift in Sources */,
@@ -532,7 +294,6 @@
 				BB58D0371F826CA0A19B06AE /* MerchOrder.swift in Sources */,
 				098200E2FB05CBE4AB2ED4F8 /* MerchView.swift in Sources */,
 				463D22DFC11E1BC647EF235C /* MerchViewModel.swift in Sources */,
-				605DEF084CCC047FDB6BD74C /* NetworkModels.swift in Sources */,
 				1494A1815A785E2685E00BFA /* ProfileView.swift in Sources */,
 				A77D26382E55554C838F1DB7 /* ResultsView.swift in Sources */,
 				126A7B5AD5B625E21DC71C83 /* ScheduleView.swift in Sources */,
@@ -546,7 +307,6 @@
 				E9898FD053FE598F0E81A17D /* VoteDetailView.swift in Sources */,
 				1EDC182BAC7ACC0887141429 /* VotingView.swift in Sources */,
 				3A368D07E3D7C90F167C0004 /* VotingViewModel.swift in Sources */,
-				CBDE01ED8EC2A0C449CDFA10 /* WebBridge.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -558,7 +318,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1796683422;
+				CURRENT_PROJECT_VERSION = 1796826434;
 				DEVELOPMENT_TEAM = 799QCM8MAT;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1.1;
@@ -572,7 +332,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 1796683422;
+				CURRENT_PROJECT_VERSION = 1796826434;
 				DEVELOPMENT_TEAM = 799QCM8MAT;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1.1;
