@@ -35,7 +35,17 @@ struct HomeScreen: View {
     var body: some View {
         ScrollView { VStack(spacing: 18) {
             ZStack(alignment: .bottomLeading) {
-                Image("LeagueHero").resizable().scaledToFill().frame(height: 280).clipped()
+                Color.clear
+                    .frame(height: 280)
+                    .overlay {
+                        GeometryReader { geometry in
+                            Image("LeagueHero")
+                                .resizable()
+                                .scaledToFill()
+                                .frame(width: geometry.size.width, height: geometry.size.height)
+                                .clipped()
+                        }
+                    }
                 LinearGradient(colors: [.clear, ink.opacity(0.96)], startPoint: .top, endPoint: .bottom)
                 VStack(alignment: .leading, spacing: 8) {
                     Text("CONCRETE LEAGUE · RAIN BEAT TIME")
